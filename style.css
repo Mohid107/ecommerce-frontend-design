@@ -16,6 +16,7 @@ body {
     background-color: #f6f8fd;
     width: 100%;
     overflow-x: hidden;
+    cursor: url('cursor.png'),auto;
 }
 
 header {
@@ -1370,4 +1371,163 @@ li {
 
 .p-banner button:hover{
     background-color: #e28017;
+}
+
+
+
+
+/* --------------------------- MEDIA QUERIES --------------------------- */
+
+/* Tablets (max-width: 1024px) */
+@media (max-width: 1024px) {
+  .head-container, nav, .main-section, .sale-section,
+  .items-section, .inquiry-section .content, 
+  .recommended-section, .services-section, 
+  .countries-section, .footer-container .footer-links,
+  .bar-content {
+    flex-direction: column;
+    width: 95vw;
+    align-items: center;
+  }
+
+  .search-bar {
+    width: 90%;
+    margin-top: 10px;
+  }
+
+  .main-section {
+    height: auto;
+    flex-wrap: wrap;
+  }
+
+  .main-section .categories,
+  .main-section .banner,
+  .main-section .user-promo {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .items-section {
+    height: auto;
+  }
+
+  .items-section .group {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .recommended-section .recommended-items {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto;
+  }
+
+  .services-section .services-container {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .countries-section .countries-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Mobile Devices (max-width: 768px) */
+@media (max-width: 768px) {
+  .search-bar {
+    flex-direction: column;
+    height: auto;
+    border: none;
+  }
+
+  .search-bar input, 
+  .search-bar .cat-btn, 
+  .search-bar .search-btn {
+    width: 100%;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+  }
+
+  .menu-div {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .main-section {
+    padding: 10px;
+  }
+
+  .items-section .group {
+    grid-template-columns: 1fr;
+  }
+
+  .recommended-section .recommended-items {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .services-section .services-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .countries-section .countries-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-container .footer-links {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}
+
+/* Small Phones (max-width: 480px) */
+@media (max-width: 480px) {
+  .head-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav .nav-links {
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .sale-section .sale-items {
+    flex-direction: column;
+  }
+
+  .sale-section .sale-items .item {
+    width: 100%;
+    border-left: none;
+    border-top: 1px solid #E0E0E0;
+  }
+
+  .recommended-section .recommended-items {
+    grid-template-columns: 1fr;
+  }
+
+  .countries-section .countries-container {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-container .footer-bar {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .footer-container .footer-links {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  footer .newsletter form {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  footer .newsletter form input, 
+  footer .newsletter form button {
+    width: 100%;
+  }
 }
